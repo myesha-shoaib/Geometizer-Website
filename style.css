@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  padding: 20px;
+}
+
+.circle-box {
+  width: min(90vw, 700px);
+  min-height: min(90vw, 700px);
+  border: 3px solid white;
+  border-radius: 50%;
+  text-align: center;
+  padding: clamp(35px, 8vw, 90px) clamp(25px, 7vw, 80px);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.2);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+h1 {
+  font-size: clamp(26px, 5vw, 42px);
+  margin-bottom: clamp(25px, 6vw, 55px);
+}
+
+.description {
+  font-size: clamp(14px, 3vw, 22px);
+  font-weight: bold;
+  font-style: italic;
+  line-height: 1.4;
+  margin-bottom: clamp(25px, 5vw, 45px);
+}
+
+label {
+  font-size: clamp(16px, 3vw, 22px);
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+input {
+  width: 100%;
+  padding: clamp(10px, 2vw, 15px);
+  font-size: clamp(15px, 2.5vw, 20px);
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  margin-bottom: 25px;
+}
+
+.result {
+  font-size: clamp(16px, 3vw, 24px);
+  font-weight: bold;
+  margin-bottom: 25px;
+  min-height: 60px;
+}
+
+button {
+  width: fit-content;
+  margin: 0 auto;
+  padding: clamp(10px, 2vw, 15px) clamp(18px, 4vw, 28px);
+  font-size: clamp(16px, 2.5vw, 20px);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: white;
+  color: #333;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #00bcd4;
+  color: white;
+  transform: scale(1.05);
+}
+
+@media (max-width: 480px) {
+  .circle-box {
+    border-radius: 30px;
+    min-height: auto;
+  }
+}
